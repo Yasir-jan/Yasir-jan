@@ -1,15 +1,31 @@
 
 ## Hi there, I'm Yasir Jan! 👋
-### 🚀 Future AI Expert | Python Developer | Problem Solver
+### 🚀 AI Automation Developer | I help businesses automate support & lead follow-up with n8n, Make.com & AI Agents| 
 
-I am a passionate student and developer from **Pakistan 🇵🇰**, actively learning **Generative AI** and building cool automation tools. My goal is to solve real-world problems using Python.
+Hi, I’m Yasir Jan, an AI Automation Developer.
 
-- 🔭 I’m currently working on **AI Scam Detector (Streamlit App)**
-- 🌱 I’m currently learning **Agentic AI & Large Language Models (LLMs)**
-- 👯 I’m looking to collaborate on **Open Source Python Projects**
-- 💬 Ask me about **Python, Streamlit, and Google Gemini API**
+I help small businesses, solo entrepreneurs, and growing teams cut down on repetitive work by automating customer support, lead handling, and data sync using n8n, Make.com, and Claude Code.
 
----
+🔹 WHAT I DO
+• AI Customer Support Automation: connect forms and emails to AI agents with custom knowledge bases for instant replies.
+• Lead Capture & Follow-up: capture leads from forms and websites, sync them to your CRM, and trigger follow-up messages automatically
+• Workflow & Data Sync: connect Google Sheets, Slack, email, and databases so data flows without copy-pasting
+• Custom AI Agent Development: build specialized AI agents and subagents with Claude Code, n8n, and Make.com
+• Process Automation Consulting: review your manual processes and design a clear automation plan
+
+
+🔹 FEATURED PROJECTS
+AI Customer Support Workflow (Make.com + FAQ AI Agent + auto email)
+pk-examtutor, a published Claude Code subagent for competitive exam prep
+GPL 2026, a live tournament management web platform
+
+🔹 TECH STACK
+n8n | Make.com | Claude Code | AI Agents | API Integrations | Webhooks | Web Development
+
+🔹 LET’S WORK TOGETHER
+Have a repetitive task eating your time? Message me or email me for a free 15-minute automation chat.
+📧 jan369538@gmail.com
+🌐 Portfolio: yasirjan.pythonanywhere.com
 
 ### 🛠️ My Tech Stack
 <p align="left">
